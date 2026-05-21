@@ -1,0 +1,139 @@
+{
+  "person": {
+    "name": "Abedin M.",
+    "tagline": "Solo builder. Offline-first software. Bangladesh × Netherlands.",
+    "location": "Dhaka, BD",
+    "email": "hello@example.com",
+    "social": {
+      "github": "https://github.com/abedinm",
+      "x": "https://x.com/",
+      "linkedin": "https://linkedin.com/in/"
+    }
+  },
+  "categories": [
+    {
+      "id": "saas",
+      "label": "SaaS Products",
+      "subtitle": "Things you sign up for."
+    },
+    {
+      "id": "desktop",
+      "label": "Desktop / Installable",
+      "subtitle": "Things you install."
+    },
+    {
+      "id": "client",
+      "label": "Client Sites",
+      "subtitle": "Things I built for someone else."
+    },
+    {
+      "id": "tools",
+      "label": "Free Tools",
+      "subtitle": "Things you just use."
+    }
+  ],
+  "projects": [
+    {
+      "slug": "enterprisecore",
+      "name": "EnterpriseCore AI Suite",
+      "category": "desktop",
+      "tagline": "130-module offline business management + AI coding assistant. One payment. Your data stays on your machine.",
+      "stack": ["FastAPI", "React", "Electron", "Anthropic+OpenAI+Ollama"],
+      "status": "Beta — installer ready, code-signing pending",
+      "url": "https://enterprisecore.app",
+      "repo": null,
+      "highlight": true
+    },
+    {
+      "slug": "linguabot",
+      "name": "LinguaBot",
+      "category": "saas",
+      "tagline": "Embeddable multilingual chat widget. EN, BN, HI, UR. Drop-in <script> tag, free tier forever.",
+      "stack": ["FastAPI", "React", "Stripe", "Fly.io"],
+      "status": "Beta — accepting first tenants",
+      "url": "https://linguabot.app",
+      "repo": null,
+      "highlight": true
+    },
+    {
+      "slug": "siteforge",
+      "name": "SiteForge Studio",
+      "category": "tools",
+      "tagline": "Browser-only CMS + website builder. Localstorage. No server. No login. Free.",
+      "stack": ["Vanilla JS", "localStorage", "Cloudflare Pages"],
+      "status": "Public",
+      "url": "https://siteforge.studio",
+      "repo": "https://github.com/abedinm/siteforge-studio"
+    },
+    {
+      "slug": "cornertable",
+      "name": "Corner Table",
+      "category": "client",
+      "tagline": "Mobile-first restaurant SPA. No framework, no build step. Installable PWA.",
+      "stack": ["Vanilla JS", "PWA", "Netlify"],
+      "status": "Public",
+      "url": "https://cornertable.netlify.app",
+      "repo": "https://github.com/abedinm/cornertable"
+    },
+    {
+      "slug": "deltadesh",
+      "name": "Deltadesh",
+      "category": "client",
+      "tagline": "Dhaka consultancy site. Premium people page, JSON-driven content, admin panel.",
+      "stack": ["Vanilla JS", "Supabase", "Cloudflare Pages"],
+      "status": "Production",
+      "url": "https://deltadesh.net",
+      "repo": null
+    },
+    {
+      "slug": "deltadutch",
+      "name": "Deltadutch",
+      "category": "client",
+      "tagline": "Dutch engineering consultancy positioning for Bangladesh's fresh produce sector.",
+      "stack": ["Vanilla JS", "Python build pipeline", "Cloudflare Pages"],
+      "status": "Production",
+      "url": "https://deltadutch.com",
+      "repo": null
+    },
+    {
+      "slug": "holygrail",
+      "name": "HolyGrail",
+      "category": "desktop",
+      "tagline": "Personal life-OS. 3-mode AI assistant with crisis detection + scheduler. iPhone + desktop.",
+      "stack": ["FastAPI", "Electron", "Expo", "Neon Postgres"],
+      "status": "Personal beta",
+      "url": null,
+      "repo": null
+    },
+    {
+      "slug": "dhaka-utilities",
+      "name": "Dhaka City Ops Center",
+      "category": "tools",
+      "tagline": "Real-time map of Dhaka's utilities — power, gas, water — built on OpenStreetMap.",
+      "stack": ["Vanilla JS", "Leaflet", "Cloudflare Pages"],
+      "status": "Public",
+      "url": "https://dhaka-utilities-map.pages.dev",
+      "repo": "https://github.com/abedinm/dhaka-utilities-map"
+    },
+    {
+      "slug": "codex-tools",
+      "name": "Codex Tools",
+      "category": "tools",
+      "tagline": "11 free tools for university students. CGPA planner, attendance tracker, deadline shield, and more.",
+      "stack": ["Vanilla JS", "PWA", "Cloudflare Pages"],
+      "status": "Public",
+      "url": "https://codextools.io",
+      "repo": "https://github.com/abedinm/codex-tools"
+    },
+    {
+      "slug": "claude-skills",
+      "name": "claude-skills",
+      "category": "tools",
+      "tagline": "98 indexed Claude Code skills, curated kit + tips. For builders who want fewer keystrokes.",
+      "stack": ["Markdown", "JSON index"],
+      "status": "Public",
+      "url": null,
+      "repo": "https://github.com/abedinm/claude-skills"
+    }
+  ]
+}
