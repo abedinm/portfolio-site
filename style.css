@@ -95,6 +95,14 @@ body {
 }
 .card .top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
 .card .name { font-size: 18px; font-weight: 700; }
+/* The name link covers the whole card; the live/code links sit above it. */
+.card .card-link { color: inherit; text-decoration: none; }
+.card .card-link::after { content: ''; position: absolute; inset: 0; }
+.card .links a { position: relative; z-index: 1; }
+.card:focus-within { border-color: var(--border-strong); }
+.card a:focus-visible, .chip:focus-visible, .social a:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px;
+}
 .card .category {
   font-size: 10px; color: var(--accent); background: var(--accent-soft);
   padding: 4px 10px; border-radius: 12px; font-weight: 600;

@@ -47,15 +47,21 @@
     });
     items.forEach(p => grid.appendChild(card(p)));
   }
+  // A card holds its own "live" and "code" links, so it cannot itself be an
+  // <a> (links may not nest; the browser would split the card apart). The
+  // project name is the main link instead, and CSS stretches it over the
+  // whole card so the card stays clickable.
   function card(p) {
-    const a = document.createElement('a');
-    a.className = 'card' + (p.highlight ? ' highlight' : '');
-    a.href = p.url || p.repo || '#';
-    if (p.url) { a.target = '_blank'; a.rel = 'noopener'; }
+    const el = document.createElement('article');
+    el.className = 'card' + (p.highlight ? ' highlight' : '');
+    const href = p.url || p.repo;
     const catLabel = (data.categories.find(c => c.id === p.category) || {}).label || p.category;
-    a.innerHTML = `
+    const name = href
+      ? `<a class="card-link" href="${escape(href)}" target="_blank" rel="noopener">${escape(p.name)}</a>`
+      : escape(p.name);
+    el.innerHTML = `
       <div class="top">
-        <div class="name">${escape(p.name)}</div>
+        <h2 class="name">${name}</h2>
         <span class="category">${escape(catLabel)}</span>
       </div>
       <p class="tagline-sm">${escape(p.tagline)}</p>
@@ -70,7 +76,7 @@
         </span>
       </div>
     `;
-    return a;
+    return el;
   }
   function escape(s) {
     return String(s).replace(/[&<>"']/g, c => ({
