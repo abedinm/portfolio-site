@@ -127,6 +127,12 @@ body {
 .card .links a { color: var(--accent); text-decoration: none; }
 .card .links a:hover { text-decoration: underline; }
 
+.filter-bar[hidden] { display: none; }
+.load-error {
+  grid-column: 1 / -1; text-align: center; color: var(--text-muted);
+  padding: 32px 16px; border: 1px dashed var(--border-strong); border-radius: var(--radius);
+}
+
 /* ---- About + footer ------------------------------------------------ */
 .about { margin: 80px 0; max-width: 720px; }
 .about h2 { font-size: 28px; font-weight: 700; margin-bottom: 16px; }
