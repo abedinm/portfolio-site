@@ -1,6 +1,26 @@
 (async () => {
-  const data = await fetch('./projects.json').then(r => r.json());
   const $ = (sel) => document.querySelector(sel);
+
+  let data;
+  try {
+    const res = await fetch('./projects.json');
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    data = await res.json();
+  } catch (err) {
+    // Opening index.html straight from disk (file://) blocks fetch, and a typo
+    // in projects.json fails to parse. Say so instead of leaving "—" and an
+    // empty grid.
+    console.error('Could not load projects.json:', err);
+    $('#person-name').textContent = 'Abedin M.';
+    $('#person-tagline').textContent = '';
+    $('#filter-bar').hidden = true;
+    const notice = document.createElement('p');
+    notice.className = 'load-error';
+    notice.setAttribute('role', 'alert');
+    notice.textContent = 'The project list could not be loaded. Please reload the page, or try again later.';
+    $('#grid').appendChild(notice);
+    return;
+  }
 
   $('#person-name').textContent = data.person.name;
   $('#person-tagline').textContent = data.person.tagline;
