@@ -27,6 +27,14 @@ Open `projects.json`. Add or modify entries under `projects[]`:
 
 Categories: `saas`, `desktop`, `client`, `tools`. Add new categories in `categories[]`.
 
+## Validate
+
+```bash
+node scripts/validate-projects.mjs
+```
+
+Checks `projects.json` (valid JSON, unique slugs, every category exists, https URLs). The same check runs on every push and pull request via `.github/workflows/validate.yml`.
+
 ## Deploy
 
 Pushed to `main` → Cloudflare Pages auto-deploys via `.github/workflows/deploy.yml`.
